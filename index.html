@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desmotivational Fluff</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pop: {
+                yellow: '#F9E04C',
+                blue: '#4EA7D9',
+                red: '#E84A36',
+                pink: '#FF94C2',
+                cream: '#F4F1EA',
+                black: '#1a1a1a',
+                orange: '#FF851B',
+                green: '#2ECC40',
+                purple: '#B10DC9',
+              }
+            },
+            fontFamily: {
+              sans: ['Public Sans', 'sans-serif'],
+              comic: ['Bangers', 'cursive'],
+            },
+            boxShadow: {
+              'hard': '4px 4px 0px 0px rgba(26, 26, 26, 1)',
+              'hard-lg': '8px 8px 0px 0px rgba(26, 26, 26, 1)',
+            },
+            animation: {
+              'wiggle': 'wiggle 1s ease-in-out infinite',
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+            },
+            keyframes: {
+              wiggle: {
+                '0%, 100%': { transform: 'rotate(-3deg)' },
+                '50%': { transform: 'rotate(3deg)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      .bg-halftone {
+        background-color: #F4F1EA;
+        background-image: radial-gradient(#d1d5db 3px, transparent 3px);
+        background-size: 24px 24px;
+      }
+      .text-stroke-sm {
+        -webkit-text-stroke: 1px #1a1a1a;
+      }
+      .text-stroke {
+        -webkit-text-stroke: 2px #1a1a1a;
+      }
+      .text-stroke-white {
+        -webkit-text-stroke: 4px white;
+        paint-order: stroke fill;
+      }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700;900&family=Bangers&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-halftone text-pop-black min-h-screen antialiased selection:bg-pop-yellow selection:text-pop-black">
+    <div id="root"></div>
+  </body>
+</html>
